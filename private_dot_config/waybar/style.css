@@ -1,0 +1,126 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Inter Light;
+    font-size: 16px;
+    min-height: 0;
+    font-family: "JetBrainsMono Nerd Font", FontAwesome, sans-serif;
+}
+window#waybar {
+    background-color: #3d3540;
+    border-bottom: 2px dashed #a678d3;
+    border-top: 2px dashed #a678d3;
+    padding-top: 5px;
+    color: #a678d3; 
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/*
+window#waybar.empty {
+    background-color: transparent;
+}
+window#waybar.solo {
+    background-color: #FFFFFF;
+}
+*/
+
+#workspaces {
+	background: transparent;
+	margin: 5px -5px 5px 5px;
+  padding: 0px 5px 0px 5px;
+	border-radius: 16px;
+  border: solid 0px @white;
+  font-weight: normal;
+  font-style: normal;
+}
+
+#workspaces button.persistent {
+    color: @black;
+    border-radius: 16px;
+    font-weight: bold;
+    text-shadow: 0px 0px 3px black;
+}
+
+#workspaces button {
+    padding: 0px 5px;
+    border-radius: 16px;
+    color: @white;
+    background-color: transparent;
+    text-shadow: 0px 0px 3px @white;
+}
+
+#workspaces button.active {
+    color: @brgreen;
+    border-radius: 16px;
+    font-weight: bold;
+    text-shadow: 0px 0px 3px @brgreen;
+}
+
+#workspaces button:hover {
+	color: @brgreen;
+  text-shadow: 0px 0px 3px @brgreen;
+}
+
+#mpd, #pulseaudio, #network, #cpu, #memory, #temperature, #clock, #window {
+    padding-left: 8px;
+    padding-right: 8px;
+    /*
+    padding-top: 5px;
+    padding-bottom: 5px;
+    */
+
+    background-color: transparent;
+    color: inherit;
+    font-weight: 600;
+    border-top: 4px solid transparent;
+    border-bottom: 3px solid transparent;
+    border-left: 2px dashed #a678d3;
+}
+
+#tray {
+    padding-left: 8px;
+    padding-right:8px;
+    min-width: 40px;
+    border-left: 2px dashed #a678d3;
+    font-size: 20px;
+}
+
+#window {
+    min-width: 500px;
+}
+
+#clock {
+    font-size: 14px;
+}
+
+#mpd.playing {
+
+    background: repeating-linear-gradient(
+          45deg,
+          #453e48,
+	  #453e48 12px,
+	  #3d3540 12px,
+	  #3d3540 24px
+    );
+    background-size: 120% 100%;
+    animation: scroll 0.5s linear infinite;
+
+}
+
+@keyframes scroll {
+    from {
+        background-position: -33.941125497px 0;
+    }
+    to {
+        background-position: 0 0;
+    }
+}
+
+#workspaces button.active label {
+  color: #f0b1eb;
+}
