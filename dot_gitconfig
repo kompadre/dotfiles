@@ -1,0 +1,5 @@
+[user]
+	name = Alexey S. Kompaniets 
+	email = kompadre@gmail.com
+[pull]
+	rebase = false
